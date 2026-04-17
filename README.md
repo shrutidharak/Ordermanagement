@@ -521,6 +521,3 @@ spring.h2.console.path=/h2-console
 
 ---
 
-## Author
-
-Built for the **Automovill Backend Engineering Assignment**.
